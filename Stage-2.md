@@ -1,7 +1,8 @@
-Welcome to the pfs Stage 1 wiki!
+Welcome to the pfs Stage 2 wiki!
 
-## Stage 1
+# Stage 2
 
-1. Plain HTML5 Page
-2. Copy of above page styled with CSS3
-3. Copy of above page styled with CSS3 with element modified using JavaScript - this is where I will introduce interaction.
+1. Design UX
+2. Model
+3. View
+4. Controller
